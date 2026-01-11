@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    top: 0;
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+    background-color: rgb(5, 8, 53);
+    display: flex;
+    justify-content: center;
+    color: rgb(241, 136, 16);
+    padding: 15px;
+}
+
+body {
+    min-height: 100vh;
+    background: #537086;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:rgb(11, 23, 94);
+    gap: 30px;
+}
+
+main {
+    margin-top: 50px;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #e4e8eb;
+    box-shadow: 12px 5px 5px rgba(71, 71, 71, 60%);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    background-color: rgb(216, 247, 247);
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+ul {
+    padding-bottom: 20px;
+}
+
+.habit-item {
+    list-style-type: none;
+    margin-bottom: 10px;
+    padding: 5px;
+    background-color: rgb(216, 247, 247);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    color: rgb(240, 100, 7);;
+    gap: 10px;
+}
+
+.add-btn {
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    color: white;
+    background-color: rgb(240, 100, 7);
+    border: none;
+    border-radius: 10px;
+}
+
+.add-btn:hover {
+    transform: scale(1.2);
+}
+
+.delete-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    transition: transform 0.3s ease;
+    color: white;
+    background-color: rgb(216, 43, 43);
+    border: none;
+    border-radius: 10px;
+}
+
+.delete-button:hover {
+    transform: scale(1.2);
+}
+
+.days {
+    display: flex;
+    gap: 5px;
+}
+
+.day {
+    padding: 5px;
+    border: 1px solid #999;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.day:hover {
+    transform: scale(1.2);
+}
+
+.day.completed {
+    background: #4caf50;
+    color: white;
+    border-color: #09290a;
+}
+
+.progress {
+  font-weight: bold;
+  margin-left: 10px;
+  color: #333;
+}
+
+.day.today {
+  border: 2px solid #ff9800;
+  font-weight: bold;
+}
